@@ -1,4 +1,4 @@
-xxxx# Offline Visual Assistant
+Offline Visual Assistant
 
 This project provides an offline AI pipeline for visually impaired users. It combines object detection, OCR, lightweight reasoning, and text-to-speech in a modular FastAPI backend.
 
